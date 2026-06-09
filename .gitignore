@@ -1,0 +1,24 @@
+﻿# Large media files - too large for GitHub
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# DaVinci Resolve project files (binary)
+*.drp
+
+# Large render folders
+рендеры видео/
+export/*.mp4
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
